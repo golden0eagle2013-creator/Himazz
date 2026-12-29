@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="48%" r="46%">
+      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#A855F7" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="eyeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7CF4FF" />
+      <stop offset="55%" stop-color="#00E5FF" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="#000000" />
+  <circle cx="256" cy="256" r="220" fill="url(#bgGlow)" />
+  <g filter="url(#glow)">
+    <rect x="122" y="168" width="96" height="104" rx="44" fill="url(#eyeGrad)" />
+    <rect x="294" y="168" width="96" height="104" rx="44" fill="url(#eyeGrad)" />
+    <path d="M 192 326 Q 256 376 320 326" fill="none" stroke="#00E5FF" stroke-width="18" stroke-linecap="round" />
+  </g>
+</svg>

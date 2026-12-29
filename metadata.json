@@ -1,0 +1,6 @@
+{
+  "name": "HIMAZZ AI",
+  "description": "مساعد ذكي صوتي باللهجة المصرية الإسكندرانية عمله إبراهيم محمد، بوجه OLED تفاعلي ودعم كامل للصوت والذكاء الاصطناعي.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
